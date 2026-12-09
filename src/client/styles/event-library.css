@@ -1,0 +1,105 @@
+.workspace-library {
+  background: #eeecf7;
+  border: 1px solid #dedbed;
+  border-radius: 20px;
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+}
+
+.workspace-library__head {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  justify-content: space-between;
+}
+
+.workspace-library__head > div {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.workspace-library__head h2 {
+  font-size: clamp(1.3rem, 1rem + 1vw, 1.8rem);
+  letter-spacing: -0.035em;
+}
+
+.workspace-library__count {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.workspace-library__list {
+  display: grid;
+  gap: 0.7rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.workspace-card {
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.5rem;
+  justify-content: space-between;
+  min-width: 0;
+  padding: 1rem;
+}
+
+.workspace-card__copy {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.workspace-card__eyebrow {
+  color: var(--mastermind);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.workspace-card__eyebrow span {
+  color: var(--workhorse);
+}
+
+.workspace-card h3 {
+  font: 700 1rem / 1.35 var(--font-text);
+}
+
+.workspace-card__copy > p:last-child {
+  color: var(--ink-soft);
+  font-size: 0.86rem;
+}
+
+.workspace-card__open {
+  flex: none;
+}
+
+.workspace-card__open[aria-pressed='true'] {
+  background: #eee9ff;
+  border-color: #d3c8ff;
+  color: #2a2055;
+}
+
+.workspace-library__empty {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 34rem) {
+  .workspace-card {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .workspace-card__open {
+    width: 100%;
+  }
+}

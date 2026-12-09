@@ -1,0 +1,33 @@
+/* PlanTrio's deep-violet workspace and soft-lavender planning surfaces. */
+:root {
+  --paper: #f7f6fc;
+  --paper-deep: #eeecf7;
+  --ink: #19172e;
+  --ink-soft: #5d5a77;
+  --line: #dedbed;
+  --signal: #a52c55;
+  --on-signal: #fff;
+  --mastermind: #6242d7;
+  --workhorse: #16765f;
+  --devil: #a33352;
+  --card: #fff;
+  --highlight: #ddd3ff;
+  --side-ink: #f7f5ff;
+  --side-muted: #bdb8d2;
+
+  --font-display: 'Bricolage Grotesque Variable', system-ui, sans-serif;
+  --font-text: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --size-display: clamp(2.5rem, 1.5rem + 4.5vw, 5.5rem);
+  --size-title: clamp(1.4rem, 1.1rem + 1vw, 2rem);
+  --size-body: 1.125rem;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-feedback: 200ms;
+  --t-enter: 600ms;
+
+  --radius: 18px;
+  --gap: 1.25rem;
+  --shadow-card: 0 18px 48px rgb(34 24 72 / 7%);
+}

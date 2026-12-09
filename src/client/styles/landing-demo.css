@@ -1,0 +1,117 @@
+/* The sample brief and review ledger shown on the landing page. */
+.demo {
+  position: relative;
+  margin: 0;
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  overflow: hidden;
+  border: 1px solid #31524c;
+  border-radius: 24px;
+  background: var(--ink);
+  color: var(--side-ink);
+  box-shadow: 0 24px 70px rgb(23 45 42 / 18%);
+}
+
+.demo__top {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.demo__kicker,
+.demo__brief-label {
+  color: #b9d1c4;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.demo__heading {
+  margin-top: 0.35rem;
+  font: 700 1.25rem / 1.2 var(--font-display);
+}
+
+.demo__badge {
+  flex: none;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid #6c8a7f;
+  border-radius: 999px;
+  color: var(--side-ink);
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.demo__brief {
+  padding: 0.9rem 1rem;
+  border: 1px solid #47645c;
+  border-radius: 14px;
+  background: rgb(255 255 255 / 5%);
+}
+
+.demo__event {
+  margin-top: 0.35rem;
+  font: 700 1.15rem var(--font-display);
+}
+
+.demo__facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0.75rem 0 0;
+}
+
+.demo__facts dt {
+  color: #b9d1c4;
+  font-size: 0.78rem;
+}
+
+.demo__facts dd {
+  margin: 0.1rem 0 0;
+  font-weight: 750;
+}
+
+.demo__turns {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.demo .turn {
+  padding: 0.65rem 0.8rem;
+  border: 1px solid #47645c;
+  border-left: 3px solid var(--line);
+  border-radius: 10px;
+  background: rgb(255 255 255 / 5%);
+  color: var(--side-ink);
+  font-size: 0.88rem;
+  line-height: 1.4;
+  animation: none;
+}
+
+.demo .turn--mastermind {
+  border-left-color: #9dc1ef;
+}
+
+.demo .turn--workhorse {
+  border-left-color: #90d0a6;
+}
+
+.demo .turn--devils_advocate {
+  border-left-color: #f0a392;
+}
+
+.demo .turn__who {
+  margin-bottom: 0.2rem;
+  color: var(--highlight);
+}
+
+.demo__caption {
+  color: #c4d2cc;
+  font-size: 0.82rem;
+}

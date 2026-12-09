@@ -1,0 +1,117 @@
+.checklist-workspace {
+  display: grid;
+  gap: 1rem;
+}
+
+.checklist-summary {
+  align-items: center;
+  background: #211d3b;
+  border: 1px solid #3c365c;
+  border-radius: 16px;
+  color: #f8f6ff;
+  display: grid;
+  gap: 0.8rem 1.5rem;
+  grid-template-columns: minmax(0, 1fr) minmax(10rem, 0.7fr);
+  padding: 1rem 1.25rem;
+}
+
+.checklist-summary .eyebrow {
+  color: #cbbdff;
+}
+
+.checklist-summary strong {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+.checklist-privacy {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.task-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.task-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 2.5vw, 1.4rem);
+}
+
+.task-card--done {
+  border-inline-start: 4px solid var(--workhorse);
+}
+
+.task-card__head {
+  align-items: start;
+  display: flex;
+  gap: 0.85rem;
+}
+
+.task-card__head > div {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.task-card__head h3 {
+  font: 700 1rem / 1.4 var(--font-text);
+}
+
+.task-card__complete input {
+  accent-color: var(--workhorse);
+  height: 1.2rem;
+  width: 1.2rem;
+}
+
+.task-card__warning {
+  color: var(--devil);
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+.task-card__fields {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.task-card__fields label {
+  color: var(--ink-soft);
+  display: grid;
+  font-size: 0.85rem;
+  font-weight: 650;
+  gap: 0.35rem;
+}
+
+.task-editor__actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1rem;
+  margin-top: 1rem;
+}
+
+.task-editor__actions p {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 46rem) {
+  .task-card__fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 34rem) {
+  .checklist-summary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

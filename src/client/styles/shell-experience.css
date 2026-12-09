@@ -1,0 +1,140 @@
+.shell {
+  background: var(--paper);
+}
+
+.side {
+  background: #19172e;
+  border-color: #302c4a;
+  color: var(--side-ink);
+  gap: 0.75rem;
+  padding: 1.15rem clamp(1rem, 3vw, 1.5rem);
+}
+
+.side__brand {
+  color: var(--side-ink);
+  font-size: 1.45rem;
+}
+
+.brand__mark {
+  background: linear-gradient(140deg, #a994ff, #6947e6);
+  border-radius: 11px;
+  box-shadow: 0 6px 18px rgb(105 71 230 / 35%);
+  color: #fff;
+}
+
+.side__tag,
+.side__group {
+  color: var(--side-muted);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+}
+
+.side__group {
+  margin: 1.25rem 0 0.4rem 0.85rem;
+}
+
+.side__nav {
+  gap: 0.3rem;
+  margin: 0;
+}
+
+.side__nav a {
+  border-radius: 12px;
+  color: #e5e2f1;
+  font-size: 0.96rem;
+  font-weight: 650;
+  min-height: 46px;
+  transition:
+    background var(--t-feedback) var(--ease-out),
+    color var(--t-feedback) var(--ease-out);
+}
+
+.side__nav a:hover {
+  background: rgb(255 255 255 / 9%);
+}
+
+.side__nav a[aria-current='page'] {
+  background: #ddd3ff;
+  color: #211b40;
+}
+
+.side__badge {
+  background: #6848df;
+  color: #fff;
+}
+
+.side__foot {
+  color: var(--side-muted);
+  line-height: 1.55;
+}
+
+.side__foot a {
+  color: #c9bcff;
+  text-underline-offset: 3px;
+}
+
+.side :focus-visible {
+  outline-color: #c9bcff;
+}
+
+.main {
+  min-width: 0;
+  padding: clamp(1.25rem, 4vw, 3.25rem) clamp(1rem, 4vw, 3.5rem) 4rem;
+}
+
+.page {
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  margin-inline: auto;
+  max-width: 88rem;
+}
+
+.page__head {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1.3rem;
+}
+
+.page__title {
+  color: var(--ink);
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  letter-spacing: -0.045em;
+}
+
+.page__lead {
+  color: var(--ink-soft);
+  font-size: 1rem;
+  margin-top: 0.65rem;
+}
+
+.plan-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 62rem) {
+  .side {
+    grid-template-rows: auto auto 1fr auto;
+    padding: 1.65rem 1.15rem;
+  }
+
+  .side__nav {
+    margin-top: 0;
+  }
+
+  .side__foot {
+    border-top: 1px solid #393550;
+    padding-top: 1.15rem;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .side__group {
+    margin-top: 0.45rem;
+  }
+
+  .side__nav {
+    margin-bottom: 0.35rem;
+  }
+}

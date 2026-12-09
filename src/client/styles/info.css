@@ -1,0 +1,246 @@
+/* The information pages: how it works, the guide, the questions. */
+
+.land {
+  display: grid;
+  gap: 1.5rem;
+  scroll-margin-top: 1rem;
+}
+
+.land__title {
+  font-size: var(--size-title);
+  max-width: 34rem;
+}
+
+.land__lead {
+  margin-top: 0.75rem;
+}
+
+.land__lead,
+.land__note {
+  max-width: 40rem;
+  color: var(--ink-soft);
+}
+
+.steps,
+.cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.step,
+.cardlet {
+  display: grid;
+  gap: 0.5rem;
+  align-content: start;
+  padding: 1.25rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.step::before {
+  counter-increment: step;
+  content: counter(step);
+  font: 800 1rem var(--font-display);
+  color: var(--ink-soft);
+}
+
+.step__title,
+.cardlet h3 {
+  font-size: 1.2rem;
+}
+
+.step--mastermind {
+  color: var(--mastermind);
+}
+
+.step--workhorse {
+  color: var(--workhorse);
+}
+
+.step--devils_advocate {
+  color: var(--devil);
+}
+
+.step p,
+.cardlet p,
+.step h3 {
+  color: var(--ink);
+}
+
+.land--split {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+@media (min-width: 62rem) {
+  .land--split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 3rem;
+  }
+}
+
+.checks {
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.25rem 0 0;
+}
+
+.checks dt {
+  font: 700 1rem var(--font-display);
+}
+
+.checks dd {
+  margin: 0.1rem 0 0;
+  color: var(--ink-soft);
+}
+
+.sample {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.25rem;
+  border: 2px dashed var(--line);
+  border-radius: var(--radius);
+  background: var(--paper-deep);
+}
+
+.sample__title {
+  font-size: 1.1rem;
+}
+
+.tags {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tags li {
+  padding: 0.4rem 0.9rem;
+  border: 2px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+}
+
+.faq {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 48rem;
+}
+
+.faq details {
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+}
+
+.faq summary {
+  cursor: pointer;
+  padding: 0.9rem 1.1rem;
+  min-height: 44px;
+  font-weight: 700;
+}
+
+.faq details p {
+  padding: 0 1.1rem 1rem;
+  color: var(--ink-soft);
+}
+
+.stack {
+  display: grid;
+  gap: 4rem;
+}
+
+.route {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.route__stops {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.25rem;
+}
+
+.route__stops li {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 1rem;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  background: var(--card);
+  font-weight: 700;
+}
+
+.route__stops li:not(:last-child)::after {
+  content: '\2192';
+  margin-left: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.route__loop {
+  color: var(--ink-soft);
+  max-width: 44rem;
+}
+
+.cards--wide {
+  grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr));
+}
+
+.guide__meta {
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.guide__shares {
+  margin: 0;
+  display: grid;
+  gap: 0.15rem;
+}
+
+.guide__shares div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 1px solid var(--line);
+  padding: 0.2rem 0;
+}
+
+.guide__shares dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.rules {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: grid;
+  gap: 0.5rem;
+  max-width: 48rem;
+}
+
+.notice {
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--card);
+  max-width: 48rem;
+}
+
+.notice a {
+  color: var(--ink);
+  font-weight: 700;
+}

@@ -1,0 +1,122 @@
+.budget-workspace {
+  display: grid;
+  gap: 1rem;
+}
+
+.budget-metrics {
+  align-items: end;
+  background: #211d3b;
+  border: 1px solid #3c365c;
+  border-radius: 20px;
+  color: #f8f6ff;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.budget-metrics article {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.budget-metrics article p {
+  color: #d3cee4;
+  font-size: 0.84rem;
+}
+
+.budget-metrics article strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.9rem);
+  overflow-wrap: anywhere;
+}
+
+.budget-metrics meter {
+  grid-column: 1 / -1;
+}
+
+.budget-table {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+}
+
+.budget-table__head {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  justify-content: space-between;
+}
+
+.budget-table__head > div {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.budget-table__head h2 {
+  font-size: clamp(1.25rem, 1rem + 0.8vw, 1.7rem);
+}
+
+.budget-table__head > p {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.budget-table__scroll {
+  overflow-x: auto;
+}
+
+.budget-table table {
+  border-collapse: collapse;
+  min-width: 37rem;
+  text-align: left;
+  width: 100%;
+}
+
+.budget-table th,
+.budget-table td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.65rem;
+}
+
+.budget-table thead th {
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+
+.budget-table tbody th {
+  font-weight: 700;
+}
+
+.budget-table input {
+  max-width: 12rem;
+}
+
+.budget-table__actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1rem;
+}
+
+.budget-table__actions p {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 54rem) {
+  .budget-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 32rem) {
+  .budget-metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

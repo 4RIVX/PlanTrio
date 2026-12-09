@@ -1,0 +1,5 @@
+{
+  "entry": ["src/client/main.tsx", "tests/**/*.test.{ts,tsx}", "e2e/*.spec.ts"],
+  "project": ["src/**/*.{ts,tsx}", "tests/**/*.{ts,tsx}", "e2e/**/*.ts"],
+  "ignoreDependencies": []
+}

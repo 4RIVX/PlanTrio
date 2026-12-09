@@ -1,0 +1,166 @@
+.vendor-workspace {
+  display: grid;
+  gap: 1rem;
+}
+
+.vendor-privacy {
+  background: #eee9ff;
+  border: 1px solid #d5caff;
+  border-radius: 12px;
+  color: #2d2456;
+  padding: 0.8rem 1rem;
+}
+
+.vendor-workspace__grid {
+  align-items: start;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: minmax(18rem, 0.75fr) minmax(0, 1.25fr);
+}
+
+.vendor-panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-card);
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+  padding: clamp(1rem, 2.5vw, 1.4rem);
+}
+
+.vendor-panel h2 {
+  font-size: clamp(1.25rem, 1rem + 0.8vw, 1.7rem);
+}
+
+.vendor-panel__head {
+  align-items: end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  justify-content: space-between;
+}
+
+.vendor-panel__head > div {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.vendor-panel__head > span {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.vendor-form {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.vendor-form label,
+.vendor-card__statuses label {
+  color: var(--ink-soft);
+  display: grid;
+  font-size: 0.84rem;
+  font-weight: 650;
+  gap: 0.35rem;
+}
+
+.vendor-form label > span {
+  font-size: 0.78rem;
+  font-weight: 450;
+}
+
+.vendor-form__actions {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.vendor-form__actions p {
+  color: var(--ink-soft);
+  min-height: 1.3em;
+}
+
+.vendor-list {
+  display: grid;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vendor-card {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  display: grid;
+  gap: 0.8rem;
+  min-width: 0;
+  padding: 1rem;
+}
+
+.vendor-card__head {
+  align-items: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1rem;
+  justify-content: space-between;
+}
+
+.vendor-card__head h3 {
+  font: 700 1rem / 1.35 var(--font-text);
+  margin-top: 0.2rem;
+}
+
+.vendor-card__head strong {
+  font-size: 0.95rem;
+}
+
+.vendor-card__head strong span {
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.vendor-card__contact {
+  display: grid;
+  gap: 0.2rem;
+  overflow-wrap: anywhere;
+}
+
+.vendor-card__contact a {
+  color: var(--mastermind);
+  text-underline-offset: 3px;
+}
+
+.vendor-card__statuses {
+  display: grid;
+  gap: 0.7rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.text-button {
+  background: transparent;
+  border: 0;
+  color: var(--devil);
+  cursor: pointer;
+  font: 700 0.88rem var(--font-text);
+  justify-self: start;
+  min-height: 2.75rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vendor-list__empty {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 62rem) {
+  .vendor-workspace__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 34rem) {
+  .vendor-card__statuses {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
